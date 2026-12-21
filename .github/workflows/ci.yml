@@ -40,7 +40,7 @@ jobs:
         uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.3
         with:
           channel: stable
-          version: '24'
+          version: 'latest'
       - name: Dokken
         uses: actionshub/test-kitchen@3.0.0
         env:
