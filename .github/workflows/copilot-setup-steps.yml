@@ -19,7 +19,7 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v7
       - name: Install CINC Workstation
-        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.3
+        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.4
         with:
           channel: stable
           version: '24'
